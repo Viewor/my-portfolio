@@ -41,7 +41,6 @@ const ProjectModal: FC<ProjectModalProps> = ({ project, onClose }) => {
 
   if (!project) return null;
 
-  // Portal the entire modal to document.body for proper fixed positioning
   return createPortal(
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm px-4 py-8 animate-fade-in"
@@ -168,7 +167,7 @@ const ProjectModal: FC<ProjectModalProps> = ({ project, onClose }) => {
         )}
       </div>
     </div>,
-    document.body // Mount directly to body
+    document.body
   );
 };
 
