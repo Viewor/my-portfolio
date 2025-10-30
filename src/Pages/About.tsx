@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import me from "../assets/vuyo_b.jpg";
-import Skills from "../Components/Skills";
+// import Skills from "../Components/Skills";
 import { FaHeart, FaCode, FaMusic, FaBookOpen, FaBicycle } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Experience from "../Components/AboutMe/Experience";
@@ -34,24 +34,25 @@ interface AboutProps {
 }
 
 const About: React.FC<AboutProps> = () => {
-  const experiences: ExperienceItem[] = [
-    {
-      id: 1,
-      role: "Full Stack Developer",
-      company: "Tech Solutions Inc.",
-      date: "Jan 2022 – Present",
-      description:
-        "Developed scalable web applications using React.js, Node.js, and PostgreSQL. Led UI/UX improvements to increase user engagement by 20%.",
-    },
-    {
-      id: 2,
-      role: "Frontend Developer",
-      company: "Creative Agency",
-      date: "Jun 2020 – Dec 2021",
-      description:
-        "Built responsive websites using Vue.js, Tailwind CSS, and integrated RESTful APIs. Collaborated closely with designers to maintain brand consistency.",
-    },
-  ];
+ 
+const experiences: ExperienceItem[] = [
+  {
+    id: 1,
+    role: "Software Developer",
+    company: "Erisn Africa Group",
+    date: "Sep 2024 – Present",
+    description:
+      "Developing scalable web applications to solve real-world business challenges. Built a multi-tenant accounting system for financial management with features like profit & loss, balance sheets, general ledger, and invoice tracking. Collaborated on a booking platform integrated with Instabridge for coastal resort reservations, and currently working on a secure file-sharing system to assist with tender applications for both bidder and tender issuer.",
+  },
+  {
+    id: 2,
+    role: "Frontend Developer",
+    company: "Creative Agency",
+    date: "Jun 2020 – Dec 2021",
+    description:
+      "Built responsive and visually engaging websites using Vue.js and Tailwind CSS. Integrated RESTful APIs to enhance interactivity and performance. Worked closely with UI/UX designers to maintain brand identity and deliver seamless user experiences.",
+  },
+];
 
   const educationList: EducationItem[] = [
     {
@@ -125,10 +126,10 @@ const About: React.FC<AboutProps> = () => {
         </div>
       </section>
 
-      {/* Skills Section */}
+      {/* Skills Section 
       <section className="max-w-5xl mx-auto mt-16" data-aos="fade-up">
         <Skills corSkills={true} />
-      </section>
+      </section>*/}
 
       {/* Experience */}
       <Experience experiences={experiences} />

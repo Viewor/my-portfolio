@@ -1,49 +1,83 @@
 import React from "react";
 import type { IconType } from "react-icons";
 
-// Define the type for a single hobby item
 interface HobbyItem {
-  icon: IconType; // Icon from react-icons
+  icon: IconType;
   label: string;
 }
 
-// Define the props for the Hobbies component
 interface HobbiesProps {
-  hobbiesText?: string; // Optional text for a personalized story
-  hobbiesList: HobbyItem[]; // Array of hobbies
+  hobbiesText?: string;
+  hobbiesList: HobbyItem[];
 }
 
 const Hobbies: React.FC<HobbiesProps> = ({ hobbiesText, hobbiesList }) => (
   <section
-    className="max-w-5xl mx-auto mt-16 mb-20 px-4"
+    className="max-w-5xl mx-auto mt-20 mb-24 px-4"
     data-aos="fade-up"
     aria-label="Hobbies and Interests"
   >
-    <h2 className="text-3xl font-extrabold text-primary mb-6 text-center font-heading">
-      Hobbies & Interests
+    {/* Section Heading */}
+    <h2 className="text-4xl font-extrabold text-center mb-8 font-heading">
+      <span className="bg-gradient-to-r from-gradient-from to-gradient-to bg-clip-text text-transparent">
+        Hobbies & Interests
+      </span>
     </h2>
 
-    {/* Optional paragraph for personalized story */}
+    {/* Optional paragraph */}
     {hobbiesText && (
-      <p className="max-w-3xl mx-auto text-center text-ink/90 mb-10 leading-relaxed">
+      <p className="max-w-3xl mx-auto text-center text-ink/90 mb-12 leading-relaxed text-base sm:text-lg">
         {hobbiesText}
       </p>
     )}
 
-    {/* Grid layout for icon-based hobbies */}
+    {/* Hobbies Grid */}
     {hobbiesList?.length > 0 && (
       <ul
-        className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 justify-items-center text-ink"
-        role="list" // Use a list role for accessibility
+        className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 justify-items-center"
+        role="list"
       >
         {hobbiesList.map(({ icon: Icon, label }, idx) => (
           <li
             key={idx}
-            className="flex flex-col items-center text-center p-4 bg-sand border border-accent rounded-lg shadow hover:shadow-lg transition-all duration-300"
-            role="listitem" // Use a listitem role for each hobby
+            role="listitem"
+            className="
+              group relative flex flex-col items-center justify-center text-center
+              bg-white dark:bg-bases border border-border rounded-xl
+              shadow-md hover:shadow-lg hover:border-highlight/50
+              transition-all duration-300 transform hover:-translate-y-1.5
+              p-6
+            "
           >
-            <Icon className="text-3xl text-highlight mb-2" />
-            <span className="text-base font-medium">{label}</span>
+            {/* Icon Container */}
+            <div
+              className="
+                flex items-center justify-center w-16 h-16 rounded-full
+                bg-sand dark:bg-highlight/10 mb-3
+                transition-all duration-300 group-hover:bg-highlight/10
+              "
+            >
+              <Icon className="text-3xl text-highlight transition-transform duration-300 group-hover:scale-110" />
+            </div>
+
+            {/* Label */}
+            <span
+              className="
+                text-base font-medium text-primary
+                transition-all duration-300 group-hover:text-highlight
+              "
+            >
+              {label}
+            </span>
+
+            {/* Subtle bottom accent line */}
+            <div
+              className="
+                absolute bottom-0 left-0 h-[2px] w-0
+                bg-gradient-to-r from-gradient-from to-gradient-to
+                rounded-b-xl transition-all duration-500 group-hover:w-full
+              "
+            />
           </li>
         ))}
       </ul>

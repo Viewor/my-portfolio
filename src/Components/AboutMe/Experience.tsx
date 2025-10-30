@@ -1,41 +1,58 @@
 import React from "react";
 
-// Define the type for a single experience item
 interface ExperienceItem {
-  id: string | number; // Allow both string and number types for id
+  id: string | number;
   role: string;
   company: string;
   date: string;
   description: string;
 }
 
-// Define the props for the Experience component
 interface ExperienceProps {
-  experiences: ExperienceItem[]; // Array of experiences
+  experiences: ExperienceItem[];
 }
 
 const Experience: React.FC<ExperienceProps> = ({ experiences }) => (
   <section
-    className="max-w-5xl mx-auto mt-16 px-4"
+    className="max-w-5xl mx-auto mt-20 px-4"
     data-aos="fade-up"
     aria-label="Professional Experience"
   >
-    <h2 className="text-3xl font-extrabold text-primary mb-10 text-center font-heading">
-      Professional Experience
+    <h2 className="text-4xl font-extrabold text-center mb-14 font-heading">
+      <span className="bg-gradient-to-r from-gradient-from to-gradient-to bg-clip-text text-transparent">
+        Professional Experience
+      </span>
     </h2>
 
-    <div className="space-y-6">
+    <div className="relative border-l border-gradient-from/40 pl-6 space-y-10">
       {experiences.map(({ id, role, company, date, description }) => (
         <div
-          key={id} // Ensure 'id' is unique, this is critical for React list rendering
-          className="bg-sand border border-accent rounded-lg shadow-md p-6 transition-all duration-300 hover:shadow-xl"
+          key={id}
+          className="relative bg-white dark:bg-bases border border-border rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 group"
         >
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
-            <h3 className="text-xl font-bold text-ink">{role}</h3>
-            <span className="text-sm text-accent italic mt-1 sm:mt-0">{date}</span>
+          {/* Timeline Dot */}
+          <div className="absolute -left-[10px] top-6 w-4 h-4 bg-gradient-to-r from-gradient-from to-gradient-to rounded-full border-2 border-white dark:border-bases group-hover:scale-125 transition-transform" />
+
+          {/* Header */}
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+            <h3 className="text-xl sm:text-2xl font-bold text-primary group-hover:text-gradient-to-r from-gradient-from to-gradient-to transition-colors">
+              {role}
+            </h3>
+            <span className="text-sm text-accent italic font-medium bg-sand px-3 py-1 rounded-full whitespace-nowrap">
+              {date}
+            </span>
           </div>
-          <h4 className="text-base font-semibold text-highlight mb-2">{company}</h4>
-          <p className="text-ink/90 leading-relaxed">{description}</p>
+
+          <h4 className="text-base font-semibold text-highlight mb-3">
+            {company}
+          </h4>
+
+          <p className="text-ink/90 leading-relaxed text-sm sm:text-base">
+            {description}
+          </p>
+
+          {/* Bottom Accent Bar */}
+          <div className="absolute bottom-0 left-0 h-1 w-0 bg-gradient-to-r from-gradient-from to-gradient-to rounded-b-xl transition-all duration-500 group-hover:w-full" />
         </div>
       ))}
     </div>
