@@ -72,7 +72,7 @@ const Footer = () => {
         {/* Footer Note */}
         <div className="mt-8 pt-8 border-t border-border text-center">
           <p className="text-sm text-accent">
-            &copy; 2025 Vuyolwethu Dlamini. Built with React, Tailwind CSS, and Framer Motion.
+           © 2025 Vuyolwethu Dlamini. Designed and developed with care and creativity.
           </p>
         </div>
       </div>

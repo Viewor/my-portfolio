@@ -64,7 +64,7 @@ const Projects = () => {
           <div className="text-center mb-12" data-aos="fade-down">
             <h1 className="text-4xl sm:text-5xl font-bold text-primary mb-4">
               Featured{" "}
-              <span className="bg-gradient-to-r from-gradient-from to-gradient-to bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-gradient-from via-via-color to-gradient-to bg-clip-text text-transparent">
                 Projects
               </span>
             </h1>
@@ -89,7 +89,7 @@ const Projects = () => {
                     className={`px-6 py-2.5 rounded-full font-semibold text-sm transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-highlight
                       ${
                         selectedCategory === cat
-                          ? "bg-gradient-to-r from-gradient-from to-gradient-to text-white shadow-lg scale-105"
+                          ? "bg-gradient-to-r from-gradient-from via-via-color to-gradient-to text-white shadow-lg scale-105"
                           : "bg-sand text-ink hover:bg-highlight hover:text-white border border-border"
                       }`}
                     aria-pressed={selectedCategory === cat}
@@ -157,7 +157,7 @@ const Projects = () => {
                   onClick={() => handlePageChange(idx + 1)}
                   className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 ${
                     currentPage === idx + 1
-                      ? "bg-gradient-to-r from-gradient-from to-gradient-to text-white shadow-lg"
+                      ? "bg-gradient-to-r from-gradient-from via-via-color to-gradient-to text-white shadow-lg"
                       : "bg-sand text-ink hover:bg-highlight hover:text-white border border-border"
                   }`}
                   aria-current={currentPage === idx + 1 ? "page" : undefined}

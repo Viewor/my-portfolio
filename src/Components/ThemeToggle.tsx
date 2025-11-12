@@ -18,7 +18,7 @@ const ThemeToggle = () => {
       aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
     >
       {theme === 'light' ? (
-        <FaMoon className="text-accent text-lg" />
+        <FaMoon className="text-highlight text-lg" />
       ) : (
         <FaSun className="text-highlight text-lg" />
       )}

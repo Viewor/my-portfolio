@@ -24,7 +24,7 @@ const NavItem = ({ name, path, onClick }: NavItemProps) => {
     >
       <span className="relative">
         {name}
-        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-gradient-from to-gradient-to transition-all duration-300 group-hover:w-full"></span>
+        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-gradient-from via-via-color to-gradient-to transition-all duration-300 group-hover:w-full"></span>
       </span>
     </NavLink>
   );

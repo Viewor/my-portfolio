@@ -84,18 +84,7 @@ const Home = () => {
         {/* Skills Grid */}
         <Skills corSkills={false} />
 
-        {/* Design Philosophy */}
         <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 my-20" aria-label="Call to Action and Design Philosophy" data-aos="fade-up">
-          {/* Design Philosophy */}
-          <div className="text-center mb-20">
-            <h2 className="text-3xl sm:text-4xl font-bold text-primary mb-4">
-              Design Philosophy
-            </h2>
-            <p className="text-lg sm:text-xl italic text-accent max-w-3xl mx-auto">
-              “Code is my canvas. I build systems that feel, flow, and function — with clarity, emotion, and intention.”
-            </p>
-          </div>
-
           {/* Call to Action */}
           <div className="text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-primary mb-4">

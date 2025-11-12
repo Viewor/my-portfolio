@@ -21,6 +21,7 @@ const config: Config = {
         success: 'var(--color-success)',
         'gradient-from': 'var(--color-gradient-from)',
         'gradient-to': 'var(--color-gradient-to)',
+        'via-color': 'var(--color-gradient-via)',
       },
       animation: {
         'fade-in': 'fadeIn 0.6s ease-out',

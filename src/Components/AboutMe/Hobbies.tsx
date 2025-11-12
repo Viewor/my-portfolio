@@ -19,7 +19,7 @@ const Hobbies: React.FC<HobbiesProps> = ({ hobbiesText, hobbiesList }) => (
   >
     {/* Section Heading */}
     <h2 className="text-4xl font-extrabold text-center mb-8 font-heading">
-      <span className="bg-gradient-to-r from-gradient-from to-gradient-to bg-clip-text text-transparent">
+      <span className="bg-gradient-to-r from-gradient-from via-via-color to-gradient-to bg-clip-text text-transparent">
         Hobbies & Interests
       </span>
     </h2>
@@ -74,7 +74,7 @@ const Hobbies: React.FC<HobbiesProps> = ({ hobbiesText, hobbiesList }) => (
             <div
               className="
                 absolute bottom-0 left-0 h-[2px] w-0
-                bg-gradient-to-r from-gradient-from to-gradient-to
+                bg-gradient-to-r from-gradient-from via-via-color to-gradient-to
                 rounded-b-xl transition-all duration-500 group-hover:w-full
               "
             />

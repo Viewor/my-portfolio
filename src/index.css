@@ -6,28 +6,34 @@
   --color-primary: #0F172A;
   --color-accent: #64748B;
   --color-bases: #FFFFFF;
-  --color-highlight: #3B82F6;
+  --color-highlight: #10B981;
   --color-warm: #2563EB;
   --color-sand: #F8FAFC;
   --color-ink: #1E293B;
   --color-border: #E2E8F0;
   --color-success: #10B981;
-  --color-gradient-from: #3B82F6;
-  --color-gradient-to: #8B5CF6;
+  /* --color-gradient-from: #3B82F6; */
+  /* --color-gradient-to: #8B5CF6; from-[#10B981] to-[#84CC16]*/
+  --color-gradient-from: #10B981;
+  --color-gradient-via: #22C55E;
+  --color-gradient-to: #84CC16;
 }
 
 [data-theme="dark"] {
   --color-primary: #F8FAFC;
   --color-accent: #94A3B8;
   --color-bases: #0F172A;
-  --color-highlight: #60A5FA;
+  --color-highlight: #2563EB;
   --color-warm: #3B82F6;
   --color-sand: #1E293B;
   --color-ink: #E2E8F0;
   --color-border: #334155;
   --color-success: #34D399;
-  --color-gradient-from: #60A5FA;
-  --color-gradient-to: #A78BFA;
+  /* --color-gradient-from: #60A5FA;
+  --color-gradient-to: #A78BFA;*/
+  --color-gradient-from: #2563EB;
+  --color-gradient-via: #06B6D4;
+  --color-gradient-to: #22C55E;
 }
 
 .fade-in-up {
@@ -66,11 +72,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
   background-color: var(--color-bases);
   color: var(--color-ink);
-  line-height: 1.6;
+  line-height: 1.5;
 }
 
 p {
-  line-height: 1.7;
+  line-height: 1.5;
   margin-bottom: 1rem;
 }
 

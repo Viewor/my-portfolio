@@ -55,7 +55,7 @@ const HeroSection = () => {
         <motion.div variants={itemVariants} className="space-y-6">
           <motion.div
             variants={itemVariants}
-            className="inline-block px-4 py-2 bg-gradient-to-r from-gradient-from to-gradient-to rounded-full text-white text-sm font-semibold"
+            className="inline-block px-4 py-2 bg-gradient-to-r from-gradient-from via-via-color to-gradient-to rounded-full text-white text-sm font-semibold"
           >
             Full Stack Developer
           </motion.div>
@@ -65,7 +65,7 @@ const HeroSection = () => {
             className="text-5xl sm:text-6xl lg:text-7xl font-bold text-primary leading-tight"
           >
             Hi, I'm{" "}
-            <span className="bg-gradient-to-r from-gradient-from to-gradient-to bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-gradient-from via-via-color to-gradient-to bg-clip-text text-transparent">
               Vuyolwethu
             </span>
           </motion.h1>
@@ -81,10 +81,9 @@ const HeroSection = () => {
           <motion.p
             variants={itemVariants}
             className="text-base sm:text-lg text-ink leading-relaxed"
-          >
-            Specialized in building modern full-stack solutions with React,
-            Node.js, and cloud technologies. Passionate about clean code,
-            performance optimization, and creating exceptional user experiences.
+          >I create modern, intuitive web experiences that prioritize usability and clarity.
+            I write clean, efficient, and maintainable code to ensure smooth performance.
+            My goal is to build scalable, reliable applications that solve real-world problems.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -125,9 +124,9 @@ const HeroSection = () => {
         </motion.div>
 
         {/* Right Image */}
-        <motion.div variants={imageVariants} className="relative flex justify-center lg:justify-end">
+        <motion.div variants={imageVariants} className="relative hidden lg:flex justify-center lg:justify-end">
           <div className="relative">
-            <div className="absolute -inset-4 bg-gradient-to-r from-gradient-from to-gradient-to rounded-2xl opacity-20 blur-2xl"></div>
+            <div className="absolute -inset-4 bg-gradient-to-r from-gradient-from via-via-color to-gradient-to rounded-2xl opacity-20 blur-2xl"></div>
             <motion.img
               src={hero}
               alt="Portrait of Vuyolwethu Dlamini"
