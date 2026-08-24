@@ -23,6 +23,9 @@ const InfoCard = ({
 
   return (
     <article
+      onClick={() => {
+        window.location.href = to;
+      }}
       className="bg-sand border border-accent rounded-xl p-6 shadow-md hover:shadow-xl transform hover:scale-[1.03] transition-all duration-300 ease-out animate-fadeInUp"
       role="region"
       aria-labelledby={cardId}

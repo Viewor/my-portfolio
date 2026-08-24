@@ -2,39 +2,69 @@
 @import "tailwindcss";
 @config "../tailwind.config.ts";
 
-:root {
-  --color-primary: #0F172A;
-  --color-accent: #64748B;
-  --color-bases: #FFFFFF;
-  --color-highlight: #10B981;
-  --color-warm: #2563EB;
-  --color-sand: #F8FAFC;
-  --color-ink: #1E293B;
-  --color-border: #E2E8F0;
-  --color-success: #10B981;
-  /* --color-gradient-from: #3B82F6; */
-  /* --color-gradient-to: #8B5CF6; from-[#10B981] to-[#84CC16]*/
-  --color-gradient-from: #10B981;
-  --color-gradient-via: #22C55E;
-  --color-gradient-to: #84CC16;
+@import "tailwindcss";
+
+/* 1. Tell Tailwind to check for [data-theme="dark"] on the HTML tag */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* 2. Map the design tokens to Tailwind's theme engine */
+@theme {
+  --color-primary: var(--color-primary);
+  --color-accent: var(--color-accent);
+  --color-bases: var(--color-bases);
+  --color-highlight: var(--color-highlight);
+  --color-warm: var(--color-warm);
+  --color-sand: var(--color-sand);
+  --color-ink: var(--color-ink);
+  --color-border: var(--color-border);
+  --color-success: var(--color-success);
+  --color-gradient-from: var(--color-gradient-from);
+  --color-gradient-via: var(--color-gradient-via);
+  --color-gradient-to: var(--color-gradient-to);
 }
 
-[data-theme="dark"] {
-  --color-primary: #F8FAFC;
-  --color-accent: #94A3B8;
-  --color-bases: #0F172A;
-  --color-highlight: #2563EB;
-  --color-warm: #3B82F6;
-  --color-sand: #1E293B;
-  --color-ink: #E2E8F0;
-  --color-border: #334155;
-  --color-success: #34D399;
-  /* --color-gradient-from: #60A5FA;
-  --color-gradient-to: #A78BFA;*/
-  --color-gradient-from: #2563EB;
-  --color-gradient-via: #06B6D4;
-  --color-gradient-to: #22C55E;
+/* 3. Inject the Vanilla Cream values while maintaining structural roles */
+@layer theme {
+  :root {
+    /* Light Theme (Vanilla Cream Palette Mapping) */
+    --color-primary: #1c1808;         /* Darkest text/headers (950) */
+    --color-accent: #776622;          /* Secondary text/borders (700) */
+    --color-bases: #ffffff;           /* Pure white background */
+    --color-highlight: #c7aa38;       /* Main focal points (500) */
+    --color-warm: #9f882d;            /* Alternate actions (600) */
+    --color-sand: #f9f7eb;            /* Subtle light background panels (50) */
+    --color-ink: #28220b;             /* Body text (900) */
+    --color-border: #e9ddaf;          /* Light borders (200) */
+    --color-success: #10b981;         /* Kept standard green for UX success */
+    
+ 
+
+    /* Gradients inverted for Dark Mode visibility */
+    --color-gradient-from: #1c1808;   /* 950 */
+    --color-gradient-via: #28220b;    /* 900 */
+    --color-gradient-to: #504416;     /* 800 */
+  }
+
+  [data-theme="dark"] {
+    /* Dark Theme (Inverted Vanilla Cream Mapping) */
+    --color-primary: #f9f7eb;         /* Lightest text/headers (50) */
+    --color-accent: #9f882d;          /* Secondary text/borders (600) */
+    --color-bases: #1c1808;           /* Darkest background container (950) */
+    --color-highlight: #d2bb60;       /* Main focal points (400) */
+    --color-warm: #c7aa38;            /* Alternate actions (500) */
+    --color-sand: #28220b;            /* Subtle dark background panels (900) */
+    --color-ink: #f4eed7;             /* Body text (100) */
+    --color-border: #504416;          /* Dark borders (800) */
+    --color-success: #34d399;         /* Kept standard dark UI success */
+    
+      /* Gradients derived from Vanilla Cream tones */
+    --color-gradient-from: #c7aa38;   /* 500 */
+    --color-gradient-via: #d2bb60;    /* 400 */
+    --color-gradient-to: #e9ddaf;     /* 200 */
+  }
 }
+
+
 
 .fade-in-up {
   opacity: 0;

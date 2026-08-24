@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { FaPaperPlane, FaDownload } from 'react-icons/fa';
 import { motion } from 'framer-motion';
@@ -18,7 +18,7 @@ const CTAButtons = ({
   const isLight = theme === "light";
 
   const primaryBtnClass = `flex items-center justify-center gap-2 px-6 py-3 rounded-md border border-accent text-sm font-medium transition-all duration-300 
-    ${isLight ? "bg-highlight text-ink hover:bg-warm" : "bg-highlight text-ink hover:bg-warm"}
+    ${isLight ? "bg-highlight text-bases hover:bg-warm" : "bg-highlight text-bases hover:bg-warm"}
     focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-accent`;
 
   const secondaryBtnClass = `flex items-center justify-center gap-2 px-6 py-3 rounded-md border border-accent text-sm font-medium transition-all duration-300 

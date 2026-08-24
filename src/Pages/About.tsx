@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import me from "../assets/vuyo_b.jpg";
+import me from "../assets/vuyo_profile.png";
 // import Skills from "../Components/Skills";
 import { FaHeart, FaCode, FaMusic, FaBookOpen, FaBicycle } from "react-icons/fa";
 import type { IconType } from "react-icons";
@@ -94,7 +94,7 @@ const experiences: ExperienceItem[] = [
       {/* Bio + Image */}
       <section className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div
-          className="rounded-lg overflow-hidden shadow-lg bg-sand"
+          className="rounded-full overflow-hidden shadow-lg bg-sand"
           data-aos="fade-right"
         >
           <img
