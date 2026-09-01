@@ -4,9 +4,6 @@
 
 @import "tailwindcss";
 
-/* 1. Tell Tailwind to check for [data-theme="dark"] on the HTML tag */
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
-
 /* 2. Map the design tokens to Tailwind's theme engine */
 @theme {
   --color-primary: var(--color-primary);
@@ -126,4 +123,22 @@ code {
 .scrollbar-hide {
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;     /* Firefox */
+}
+
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sand);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a87c4f;
 }

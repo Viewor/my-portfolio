@@ -14,17 +14,17 @@ interface ExperienceProps {
 
 const Experience: React.FC<ExperienceProps> = ({ experiences }) => (
   <section
-    className="max-w-5xl mx-auto mt-20 px-4"
+    className="mx-auto mt-10 md:mt-20 md:px-4"
     data-aos="fade-up"
     aria-label="Professional Experience"
   >
-    <h2 className="text-4xl font-extrabold text-center mb-14 font-heading">
+    <h2 className="text-2xl md:text-4xl font-extrabold text-center mb-14 font-heading">
       <span className="bg-gradient-to-r from-gradient-from via-via-color to-gradient-to bg-clip-text text-transparent">
         Professional Experience
       </span>
     </h2>
 
-    <div className="relative border-l border-gradient-from/40 pl-6 space-y-10">
+    <div className="relative border-l border-gradient-from/40 pl-3 md:pl-6 space-y-10">
       {experiences.map(({ id, role, company, date, description }) => (
         <div
           key={id}

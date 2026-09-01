@@ -45,7 +45,7 @@ const HeroSection = () => {
 
   return (
     <motion.section
-      className="bg-bases text-ink min-h-[70vh] flex flex-col justify-center transition-colors duration-300 py-16 lg:py-24"
+      className="bg-bases text-ink min-h-[70vh] flex flex-col justify-center transition-colors duration-300 py-16 lg:pb-24"
       initial="hidden"
       animate="visible"
       variants={containerVariants}
@@ -59,7 +59,7 @@ const HeroSection = () => {
               variants={itemVariants}
               className="inline-block px-4 py-2 bg-gradient-to-r from-gradient-from via-gradient-via to-gradient-to rounded-full text-bases text-sm font-semibold shadow-sm"
             >
-              Full Stack Developer
+              Backend & Software Developer
             </motion.div>
 
             <motion.h1
@@ -76,15 +76,15 @@ const HeroSection = () => {
               variants={itemVariants}
               className="text-accent text-lg sm:text-xl leading-relaxed"
             >
-              I craft scalable, secure, and user-centered web applications that solve real-world problems.
+              I architect robust, scalable, and secure backend systems.
             </motion.p>
 
             <motion.p
               variants={itemVariants}
               className="text-base text-ink opacity-90 leading-relaxed space-y-2"
             >
-              I create modern, intuitive web experiences that prioritize usability and clarity. 
-              I write clean, efficient, and maintainable code to ensure smooth performance.
+              I specialize in building high-performance REST APIs, optimizing complex databases, 
+              and delivering clean, maintainable code for enterprise applications and freelance clients.
             </motion.p>
 
             {/* CTA Action Buttons Component */}
@@ -130,7 +130,6 @@ const HeroSection = () => {
               variants={imageVariants}
               className="relative aspect-square w-full max-w-[400px] sm:max-w-[450px] lg:max-w-[500px]"
             >
-              {/* Blur backdrop layer mimicking the glow feature from your original template */}
               <div className="absolute -inset-4 bg-gradient-to-r from-gradient-from via-gradient-via to-gradient-to rounded-full opacity-20 blur-2xl"></div>
               <div className="bg-sand border-4 border-sand relative h-full w-full overflow-hidden rounded-full shadow-xl">
                 <motion.img

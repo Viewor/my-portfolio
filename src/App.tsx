@@ -34,7 +34,7 @@ function App() {
   return (
     <ThemeProvider>
     <div
-      className="min-h-screen bg-bases text-primary font-sans subpixel-antialiased text-sm sm:text-[16px] flex flex-col px-2 sm:px-4 pb-4 leading-tight sm:leading-normal scroll-smooth select-none"
+      className="min-h-screen flex flex-col bg-bases text-primary font-sans text-sm md:text-base leading-tight md:leading-normal subpixel-antialiased px-1 md:px-4 pb-4 scroll-smooth select-none"
       data-aos="fade-in"
     >
       <div className="flex-1" data-aos="fade-up">

@@ -1,5 +1,5 @@
 import InfoCard from "../Components/InfoCard";
-import me from "../assets/vuyo_b.jpg";
+import me from "../assets/vuyo.jpg";
 import services from "../assets/services.jpg";
 import projects from "../assets/projects.png";
 import Testimonials from "./Testimonials";
@@ -16,7 +16,7 @@ const Home = () => {
       image: me,
       alt: "Portrait of Vuyo",
       description:
-        "Hi there! I'm Vuyo, a passionate Full Stack Developer specializing in modular, scalable web applications. I blend technical depth with brand-conscious design to build systems that are both functional and beautiful.",
+        "Hi there! I'm Vuyo, a dedicated Software & Backend Developer specializing in modular, scalable system architecture. I blend technical depth with efficient problem-solving to build secure server environments, optimize complex data pipelines, and power seamless digital experiences.",
       button: "Read More",
       to: "/about",
     },
@@ -24,7 +24,7 @@ const Home = () => {
       title: "Services",
       image: services,
       alt: "Laptop and code",
-      description: `I build easy-to-use and fast websites using popular tools like React and Vue. 
+      description: `I build fast, reliable, and scalable REST APIs and microservices using Node.js, Python/Django, C#/.NET, and PHP/Laravel.
       I create strong backend systems to handle your data safely and efficiently.
        I make sure your apps are secure with the latest protection methods. 
        I also help with automatic testing and hosting to keep your projects running smoothly.`,

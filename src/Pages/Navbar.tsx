@@ -48,7 +48,6 @@ function Navbar() {
                   <NavItem
                     name={link.name}
                     path={link.path}
-                    // className="text-ink hover:text-highlight transition-all duration-300 font-medium relative group"
                   />
                 </li>
               ))}

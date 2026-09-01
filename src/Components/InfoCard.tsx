@@ -36,7 +36,7 @@ const InfoCard = ({
       <img
         src={image}
         alt={alt}
-        className="w-full h-64 object-cover rounded-md mb-4 shadow-sm"
+        className="w-full h-64 object-cover rounded-md mb-2 shadow-sm self-center mx-auto"
         loading="lazy"
         data-aos="zoom-in"
         data-aos-delay="400"
@@ -54,7 +54,7 @@ const InfoCard = ({
 
       {/* Description */}
       <div
-        className="text-ink mb-4 text-justify text-sm sm:text-base line-clamp-3"
+        className="text-ink mb-4 text-left text-sm sm:text-base line-clamp-3"
         data-aos="fade-up"
         data-aos-delay="400"
       >
@@ -64,7 +64,7 @@ const InfoCard = ({
       {/* Button */}
       <NavLink
         to={to}
-        className="inline-block bg-highlight text-ink px-4 py-2 rounded-md hover:bg-warm transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent text-sm font-medium"
+        className="inline-block bg-highlight text-bases px-4 py-2 rounded-md hover:bg-warm transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent text-sm font-medium"
         aria-label={`Learn more about ${title}`}
       >
         {button}
