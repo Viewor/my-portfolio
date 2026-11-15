@@ -4,7 +4,6 @@
 
 @import "tailwindcss";
 
-/* 2. Map the design tokens to Tailwind's theme engine */
 @theme {
   --color-primary: var(--color-primary);
   --color-accent: var(--color-accent);
@@ -20,7 +19,6 @@
   --color-gradient-to: var(--color-gradient-to);
 }
 
-/* 3. Inject the Vanilla Cream values while maintaining structural roles */
 @layer theme {
   :root {
     /* Light Theme (Vanilla Cream Palette Mapping) */

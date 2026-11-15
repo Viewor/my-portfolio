@@ -37,9 +37,9 @@ const HeroSection = () => {
 
   // Stats data
   const stats = [
-    { value: "5+", label: "Years Experience" },
-    { value: "50+", label: "Projects Completed" },
-    { value: "30+", label: "Happy Clients" },
+    { value: "3+", label: "Years Experience" },
+    { value: "10+", label: "Projects Completed" },
+    { value: "100%", label: "Data Integrity Rate" },
     { value: "100%", label: "Satisfaction Rate" },
   ];
 

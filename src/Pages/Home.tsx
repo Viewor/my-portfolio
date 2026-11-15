@@ -11,36 +11,35 @@ import { NavLink } from "react-router-dom";
 const Home = () => {
 
   const cards = [
-    {
-      title: "About Me",
-      image: me,
-      alt: "Portrait of Vuyo",
-      description:
-        "Hi there! I'm Vuyo, a dedicated Software & Backend Developer specializing in modular, scalable system architecture. I blend technical depth with efficient problem-solving to build secure server environments, optimize complex data pipelines, and power seamless digital experiences.",
-      button: "Read More",
-      to: "/about",
-    },
-    {
-      title: "Services",
-      image: services,
-      alt: "Laptop and code",
-      description: `I build fast, reliable, and scalable REST APIs and microservices using Node.js, Python/Django, C#/.NET, and PHP/Laravel.
-      I create strong backend systems to handle your data safely and efficiently.
-       I make sure your apps are secure with the latest protection methods. 
-       I also help with automatic testing and hosting to keep your projects running smoothly.`,
-      button: "Explore",
-      to: "/services",
-    },
-    {
-      title: "What I’ve Built",
-      image: projects,
-      alt: "Project gallery",
-      description:
-        "Explore a curated selection of my favorite projects — from backend systems and dashboards to interactive frontends and data visualizations.",
-      button: "View Projects",
-      to: "/projects",
-    },
-  ];
+  {
+    title: "About Me",
+    image: me,
+    alt: "Portrait of Vuyo",
+    description:
+      "Hi there! I'm Vuyo, a Backend & Software Developer specializing in modular, scalable system architecture and database design. I engineer high-performance relational databases, optimize complex data schemas, and construct background automation engines to deliver secure, data-sound web infrastructures for corporate teams and freelance clients.",
+    button: "Read More",
+    to: "/about",
+  },
+  {
+    title: "Services",
+    image: services,
+    alt: "Backend server terminal and modular code blocks",
+    description:
+      "I engineer fast, resilient REST APIs and application backends utilizing Node.js (Express), PHP (Laravel), and Python. My services center heavily on secure database modeling (PostgreSQL/MySQL), asynchronous background script automation via cron scheduling, third-party API configurations, and custom system integrations designed for business scalability.",
+    button: "Explore",
+    to: "/services",
+  },
+  {
+    title: "What I’ve Built",
+    image: projects,
+    alt: "Technical software architecture diagram gallery",
+    description:
+      "Explore a curated engineering portfolio of production systems — from multi-tenant B2B accounting ledgers and geospatial property search modules built with the Haversine Formula, to automated internship workflow tracking systems and aggregate channel booking managers.",
+    button: "View Projects",
+    to: "/projects",
+  },
+];
+
 
   const impactReach = [
     { label: "Projects Deployed", value: "12+" },

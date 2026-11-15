@@ -7,8 +7,6 @@ import Experience from "../Components/AboutMe/Experience";
 import Education from "../Components/AboutMe/Education";
 import Hobbies from "../Components/AboutMe/Hobbies";
 
-// Define types for each section
-
 interface ExperienceItem {
   id: number;
   role: string;
@@ -24,35 +22,34 @@ interface EducationItem {
   period: string;
   details: string;
 }
+
 interface Hobby {
   icon: IconType;
   label: string;
 }
 
-interface AboutProps {
-  // You can define any props if required, otherwise leave this as empty
-}
+interface AboutProps {}
 
 const About: React.FC<AboutProps> = () => {
- 
-const experiences: ExperienceItem[] = [
-  {
-    id: 1,
-    role: "Software Developer",
-    company: "Erisn Africa Group",
-    date: "Sep 2024 – Present",
-    description:
-      "Developing scalable web applications to solve real-world business challenges. Built a multi-tenant accounting system for financial management with features like profit & loss, balance sheets, general ledger, and invoice tracking. Collaborated on a booking platform integrated with Instabridge for coastal resort reservations, and currently working on a secure file-sharing system to assist with tender applications for both bidder and tender issuer.",
-  },
-  {
-    id: 2,
-    role: "Frontend Developer",
-    company: "Creative Agency",
-    date: "Jun 2020 – Dec 2021",
-    description:
-      "Built responsive and visually engaging websites using Vue.js and Tailwind CSS. Integrated RESTful APIs to enhance interactivity and performance. Worked closely with UI/UX designers to maintain brand identity and deliver seamless user experiences.",
-  },
-];
+  // Enhanced to highlight backend complexity, data flows, and technical solutions
+  const experiences: ExperienceItem[] = [
+    {
+      id: 1,
+      role: "Software Developer",
+      company: "Erisn Africa Group",
+      date: "Sep 2024 – Present",
+      description:
+        "Architecting scalable web applications and relational databases to address complex business requirements. Engineered a multi-tenant B2B accounting engine using Laravel and VueJS, securing data mutations through database transactions to guarantee 100% computational integrity across profit & loss statements and automated invoice ledgers. Collaborated on connecting bespoke React frontends with high-traffic hospitality channel managers (integrated with Booking.com API infrastructure) to eliminate double-booking exceptions. Currently designing an asynchronous backend file-routing pipeline to securely handle high-volume digital document submissions for corporate tender applications.",
+    },
+    {
+      id: 2,
+      role: "Freelance & Full-Stack Developer",
+      company: "Independent Engineering Solutions",
+      date: "Jun 2020 – Present",
+      description:
+        "Building end-to-end web architectures optimized for performance and automated data collection. Engineered SARentHub, a regional property marketplace featuring real-time location discovery powered by embedding the Haversine Formula into SQL queries. Optimized overall execution latency by offloading expensive geocoding tasks to an isolated background Python script orchestrated via server cron jobs, achieving a sub-40ms endpoint response. Developed scalable backends using Node.js (ExpressJS) and PostgreSQL for cultural educational platforms, customized tailored request-for-quote B2B modules inside WordPress/MySQL web systems, and built an automated workforce tracking application utilizing React/TypeScript to replace legacy spreadsheet management operations.",
+    },
+  ];
 
   const educationList: EducationItem[] = [
     {
@@ -61,20 +58,20 @@ const experiences: ExperienceItem[] = [
       institution: "University of Technology",
       period: "2016 – 2020",
       details:
-        "Specialized in software engineering and web development. Graduated with honors.",
+        "Focused on data structures, algorithmic complexity, relational database management systems, and system design pipelines.",
     },
   ];
 
   const hobbiesList: Hobby[] = [
-    { icon: FaCode, label: "Open Source Coding" },
-    { icon: FaBookOpen, label: "Reading Tech & Philosophy" },
-    { icon: FaMusic, label: "Music Production" },
-    { icon: FaHeart, label: "Volunteering" },
+    { icon: FaCode, label: "Open Source Code Contributions" },
+    { icon: FaBookOpen, label: "Reading Tech Architecture & Philosophy" },
+    { icon: FaMusic, label: "Digital Audio Processing & Production" },
+    { icon: FaHeart, label: "Community Tech Volunteering" },
     { icon: FaBicycle, label: "Cycling Outdoors" },
   ];
 
   const hobbiesText =
-    "When I’m not coding, I enjoy hiking, photography, and exploring new tech trends. I’m passionate about open-source contributions and love attending developer meetups.";
+    "When I'm away from the terminal, I enjoy exploring architectural software patterns, open-source script optimization, and diving into tech documentation. I am deeply passionate about engineering reliable software ecosystems and actively participating in local tech meetups.";
 
   return (
     <main className="bg-bases min-h-screen text-ink px-6 py-12 animate-fade-in">
@@ -87,14 +84,14 @@ const experiences: ExperienceItem[] = [
           <span className="border-b-4 border-highlight">About Me</span>
         </h1>
         <p className="text-accent text-md sm:text-xl pt-2">
-          Full Stack Web Developer | Passionate About Scalable, Secure, and User‑Centered Systems
+          Backend & Software Developer | Focused on High-Performance APIs, Data Integrity, and System Automation
         </p>
       </section>
 
       {/* Bio + Image */}
       <section className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div
-          className="rounded-full overflow-hidden shadow-lg bg-sand"
+          className="rounded-2xl overflow-hidden shadow-lg bg-sand border border-border"
           data-aos="fade-right"
         >
           <img
@@ -104,32 +101,21 @@ const experiences: ExperienceItem[] = [
           />
         </div>
 
-        <div className="text-justify text-ink" data-aos="fade-left">
-          <h2 className="text-2xl font-bold text-primary mb-4">
+        <div className="text-justify text-ink space-y-4" data-aos="fade-left">
+          <h2 className="text-2xl font-bold text-primary">
             Hi, I'm Vuyolwethu
           </h2>
-          <p className="leading-relaxed mb-4">
-            I build modular, scalable web applications backed by a strong
-            foundation in UI/UX design and brand integrity. From accounting
-            systems and stipend platforms to hospitality dashboards, I ensure
-            every project is aligned with both vision and function.
+          <p className="leading-relaxed text-accent">
+            I engineer resilient, secure, and clean web applications backed by a reliable system architecture mindset. From building financial dashboard ledgers to automating geospatial tracking scripts, I ensure data mutations are fast, accurate, and completely sound.
           </p>
-          <p className="mb-4">
-            My toolset spans React.js, Vue.js, Tailwind CSS, Bootstrap, and
-            Figma — paired with a product mindset. I believe in crafting
-            interfaces that are intuitive, performant, and emotionally
-            resonant.
+          <p className="leading-relaxed">
+            My development ecosystem centers around **Node.js (Express), PHP (Laravel), Python, and TypeScript**—coupled with robust schema designs using **PostgreSQL and MySQL**. I enjoy writing modular, well-tested code that optimizes server operations and minimizes client API overhead.
           </p>
-          <p className="text-warm italic text-xs md:text-sm">
-            “Code is my canvas. Design is my voice.”
+          <p className="text-highlight italic text-xs md:text-sm font-semibold">
+            “Clean architecture is code written for humans; high performance is engineering written for systems.”
           </p>
         </div>
       </section>
-
-      {/* Skills Section 
-      <section className="max-w-5xl mx-auto mt-16" data-aos="fade-up">
-        <Skills corSkills={true} />
-      </section>*/}
 
       {/* Experience */}
       <Experience experiences={experiences} />
@@ -142,27 +128,27 @@ const experiences: ExperienceItem[] = [
 
       {/* CTA */}
       <section
-        className="max-w-5xl mx-auto mt-16 text-center bg-sand p-8 rounded-lg shadow-md"
+        className="max-w-5xl mx-auto mt-16 text-center bg-sand p-8 rounded-2xl border border-border shadow-sm"
         data-aos="zoom-in"
       >
         <h2 className="text-2xl font-bold text-primary mb-4">
-          Let’s Build Something Meaningful
+          Let’s Build Something Scalable
         </h2>
-        <p className="text-ink mb-6">
-          Whether you're a startup, a creative brand, or a fellow developer — I’d love to collaborate.
+        <p className="text-accent mb-6 max-w-xl mx-auto">
+          Whether you want to add an engineering resource to your corporate development team, optimize a slow database workflow, or scope a custom freelance system—let's build it right.
         </p>
         <div className="flex justify-center gap-4 flex-wrap">
           <NavLink
             to="/contact"
-            className="bg-highlight text-base px-5 py-2 rounded-md hover:bg-warm transition"
+            className="bg-highlight text-bases font-medium px-5 py-2.5 rounded-md hover:bg-primary transition duration-300 shadow-sm"
           >
             Contact Me
           </NavLink>
           <NavLink
             to="/projects"
-            className="border border-accent text-accent px-5 py-2 rounded-md hover:bg-accent hover:text-base transition"
+            className="border border-border bg-bases text-ink font-medium px-5 py-2.5 rounded-md hover:bg-sand transition duration-300 shadow-sm"
           >
-            View Projects
+            View Infrastructure Projects
           </NavLink>
         </div>
       </section>
