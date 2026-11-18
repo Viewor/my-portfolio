@@ -28,9 +28,9 @@ interface Hobby {
   label: string;
 }
 
-interface AboutProps {}
 
-const About: React.FC<AboutProps> = () => {
+
+const About: React.FC = () => {
   // Enhanced to highlight backend complexity, data flows, and technical solutions
   const experiences: ExperienceItem[] = [
     {

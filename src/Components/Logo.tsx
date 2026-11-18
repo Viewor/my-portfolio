@@ -11,7 +11,7 @@ export default function Logo() {
       <img
         src={logo2}
         alt="Vuyolwethu Dlamini logo"
-        className="w-12 md:w-14 rounded-full bg-primary dark:bg-transparent object-cover shadow-sm group-hover:scale-105 transition-transform duration-300"
+        className="w-12 md:w-14 rounded-full bg-[#151610] dark:bg-transparent object-cover shadow-sm group-hover:scale-105 transition-transform duration-300"
         loading="lazy"
       />
     </NavLink>

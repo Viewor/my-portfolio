@@ -1,51 +1,26 @@
-import { createContext, useState, useEffect, useContext } from 'react';
+import { useState, useEffect } from 'react';
 import type { ReactNode } from 'react';
-
-type Theme = 'light' | 'dark';
-
-interface ThemeContextType {
-  theme: Theme;
-  setTheme: (theme: Theme) => void;
+import { ThemeContext } from './useTheme';
+import type { Theme } from './useTheme';
+export function ThemeProvider({ children }: {
+    children: ReactNode;
+}) {
+    const [theme, setTheme] = useState<Theme>(() => {
+        try {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'light' || saved === 'dark')
+                return saved;
+        }
+        catch { /* Storage is optional. */ }
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    });
+    useEffect(() => {
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#151610' : '#faf9f6');
+        try {
+            localStorage.setItem('theme', theme);
+        }
+        catch { /* Storage is optional. */ }
+    }, [theme]);
+    return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;
 }
-
-const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
-
-interface ThemeProviderProps {
-  children: ReactNode;
-}
-
-export const ThemeProvider = ({ children }: ThemeProviderProps) => {
-  const [theme, setTheme] = useState<Theme>('dark'); // <-- default to dark
-
-  // Initialize theme
-  useEffect(() => {
-    // Always set dark theme on load
-    const initialTheme: Theme = 'dark';
-    setTheme(initialTheme);
-    document.documentElement.setAttribute('data-theme', initialTheme);
-    localStorage.setItem('theme', initialTheme);
-  }, []);
-
-  // Persist theme changes
-  useEffect(() => {
-    if (theme) {
-      document.documentElement.setAttribute('data-theme', theme);
-      localStorage.setItem('theme', theme);
-    }
-  }, [theme]);
-
-  return (
-    <ThemeContext.Provider value={{ theme, setTheme }}>
-      {children}
-    </ThemeContext.Provider>
-  );
-};
-
-// Hook for convenience
-export const useTheme = (): ThemeContextType => {
-  const context = useContext(ThemeContext);
-  if (!context) {
-    throw new Error('useTheme must be used within a ThemeProvider');
-  }
-  return context;
-};

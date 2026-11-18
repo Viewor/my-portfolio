@@ -1,68 +1,18 @@
-// App.jsx
-import { useEffect } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import AOS from "aos";
-import "aos/dist/aos.css";
-import { ThemeProvider } from './Components/ThemeContext.jsx';
-
-// Pages
-import Layout from "./Pages/Layout";
-import Home from "./Pages/Home";
-import About from "./Pages/About";
-import Projects from "./Pages/Projects";
-import Contact from "./Pages/Contact";
-import NoPage from "./Pages/NoPage";
-import Footer from "./Pages/Footer";
-import BackToTop from "./Pages/BackToTop";
-import Services from "./Pages/Services.js";
-
-function App() {
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-    AOS.init({
-      duration: 800,
-      once: true,
-      easing: "ease-out-cubic",
-      offset: 50,
-    });
-
-    // Dynamically set theme color for mobile browsers
-    const themeMeta = document.querySelector('meta[name="theme-color"]');
-    if (themeMeta) themeMeta.setAttribute("content", "#387B66");
-  }, []);
-
-  return (
-    <ThemeProvider>
-    <div
-      className="min-h-screen flex flex-col bg-bases text-primary font-sans text-sm md:text-base leading-tight md:leading-normal subpixel-antialiased px-1 md:px-4 pb-4 scroll-smooth select-none"
-      data-aos="fade-in"
-    >
-      <div className="flex-1" data-aos="fade-up">
-        <BrowserRouter>
-          <Routes>
-            <Route path="/" element={<Layout />}>
-              <Route index element={<Home />} />
-              <Route path="about" element={<About />} />
-              <Route path="projects" element={<Projects />} />
-              <Route path="services" element={<Services />} />
-              <Route path="contact" element={<Contact />} />
-              <Route path="*" element={<NoPage />} />
-            </Route>
-          </Routes>
-        </BrowserRouter>
-      </div>
-
-      <BackToTop />
-
-      <hr
-        className="border-t border-primary mb-4 transition-all duration-500 ease-in-out"
-        data-aos="zoom-in"
-      />
-
-      <Footer data-aos="fade-up" />
-    </div>
-    </ThemeProvider>
-  );
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { MotionConfig } from 'motion/react';
+import { ThemeProvider } from './Components/ThemeContext';
+import Portfolio, { HomePage, AboutPage, ProjectsPage, ProjectPage, ExpertisePage, ContactPage, NotFoundPage } from './portfolio/Portfolio';
+import './portfolio/portfolio.css';
+export default function App() {
+    return <ThemeProvider><MotionConfig reducedMotion="user"><BrowserRouter><Routes>
+    <Route element={<Portfolio />}>
+      <Route index element={<HomePage />}/>
+      <Route path="about" element={<AboutPage />}/>
+      <Route path="projects" element={<ProjectsPage />}/>
+      <Route path="projects/:slug" element={<ProjectPage />}/>
+      <Route path="services" element={<ExpertisePage />}/>
+      <Route path="contact" element={<ContactPage />}/>
+      <Route path="*" element={<NotFoundPage />}/>
+    </Route>
+  </Routes></BrowserRouter></MotionConfig></ThemeProvider>;
 }
-
-export default App;

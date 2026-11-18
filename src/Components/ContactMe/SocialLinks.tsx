@@ -14,7 +14,7 @@ const SocialLinks = () => (
         <FaGithub />
       </a>
       <a
-        href="https://linkedin.com/in/yourusername"
+        href="https://linkedin.com/in/vuyolwethu-dlamini"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="LinkedIn Profile"

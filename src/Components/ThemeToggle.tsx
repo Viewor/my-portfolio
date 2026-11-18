@@ -1,5 +1,5 @@
 import { FaSun, FaMoon } from 'react-icons/fa';
-import { useTheme } from './ThemeContext';
+import { useTheme } from './useTheme';
 
 const ThemeToggle = () => {
   const { theme, setTheme } = useTheme();
