@@ -8,7 +8,7 @@ Run npm install, then npm run dev. Use npm run lint and npm run build before dep
 
 ## Content
 
-- [Project and profile data](./src/portfolio/content.ts): contact details, CV path, technologies, experience, and eight project case studies.
+- [Project and profile data](./src/portfolio/content.ts): contact details, CV path, technologies, experience, and nine project case studies.
 - [Portfolio pages and shared UI](./src/portfolio/Portfolio.tsx): home, projects, individual case studies, about, expertise, and contact.
 - [Visual styles](./src/portfolio/portfolio.css): responsive layouts, typography, theme tokens, and animation.
 - [Downloadable CV](./public/Vuyolwethu-Dlamini-Backend-Developer-CV.pdf): a copy of the supplied backend CV. Replace it at the same path when updating the CV.
@@ -38,11 +38,25 @@ images: [
 
 The screenshots labels supply image descriptions and captions. Empty slots keep their explicit placeholder treatment. Two explicitly labelled testimonial placeholders are shown on the home page. Replace the quote, name, role / organisation, and project fields in the testimonials array in the project and profile data file with real, approved content. Remove the placeholder badge and update the section’s accessibility label when both entries are real.
 
-## Content to confirm
+## Confirmed profile and evidence
 
-The supplied CVs disagree about Erisn Africa dates, SARentHub dates, the current TIC-IT employment status, and the diploma completion year. These dates are omitted from website experience and education until confirmed. The downloadable PDF preserves the supplied document unchanged.
+The owner confirmed the following on 19 November 2026:
 
-LinkedIn and the college website were not accessible through the research tool during implementation. Their links remain available; college details come from the owner and other experience comes from the supplied CVs.
+- TIC-IT Telecoms: December 2025 – Present.
+- Erisn Africa: September 2024 – December 2025.
+- SARentHub: August 2025 – December 2025.
+- Diploma studies: 2017 – 2019; graduation: April 2020.
+- Target role: Software Developer, with a focus on backend development and integrations.
+- Available immediately; open to permanent, contract, and freelance work.
+- Remote opportunities worldwide and hybrid roles in South Africa.
+
+The downloadable PDF preserves the original supplied CV and still needs the confirmed timeline corrections. Website dates are based on the owner’s newer answers.
+
+The NOC roster, SARentHub, and college case studies now include owner-supplied implementation details. Descriptions of configured BCEA-related notifications are functionality descriptions, not a legal compliance certification. SARentHub’s validation describes manual collaboration across physical locations; VPN-based observations are not presented as proof of browser geolocation accuracy. No automated coverage or measured performance improvement is inferred from these answers.
+
+[Library Backend API public source](https://github.com/Viewor/mini_project_backend) is included as a personal code sample. Its README, package manifest, server routes, and authentication / library controllers were inspected. The project has not been executed as part of this portfolio update, and its test script is a placeholder. Most professional project repositories remain private; no new access links or invitations were created.
+
+Observed business results and metrics are still awaiting the owner’s answer to question 7. Existing outcomes describe delivered functionality without invented numbers. Screenshot and testimonial placeholders remain editable as described above.
 
 ## Vercel
 
