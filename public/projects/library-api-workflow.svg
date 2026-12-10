@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">Library Backend API workflow illustration</title>
+  <desc id="description">Illustrated flow from authenticated API requests through Express, Redis, and transactional MySQL operations.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101923"/>
+      <stop offset="1" stop-color="#1b2b35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d5aa5b"/>
+      <stop offset="1" stop-color="#f0cf86"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#background)"/>
+  <text x="76" y="82" fill="#d5aa5b" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">LIBRARY SYSTEM / API WORKFLOW</text>
+  <text x="76" y="151" fill="#f3f1e9" font-family="Arial, sans-serif" font-size="42" font-weight="700">Secure, transactional backend</text>
+  <text x="76" y="190" fill="#aab8c0" font-family="Arial, sans-serif" font-size="20">An illustrated overview based on the published API documentation.</text>
+
+  <rect x="76" y="258" width="270" height="274" rx="18" fill="#1e303a" stroke="#3b505b"/>
+  <circle cx="116" cy="302" r="20" fill="#d5aa5b"/>
+  <text x="110" y="309" fill="#101923" font-family="Arial, sans-serif" font-size="18" font-weight="700">1</text>
+  <text x="108" y="358" fill="#f3f1e9" font-family="Arial, sans-serif" font-size="24" font-weight="700">Authenticate</text>
+  <text x="108" y="402" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Register and sign in</text>
+  <text x="108" y="434" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Refresh-token rotation</text>
+  <text x="108" y="466" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">HttpOnly cookie session</text>
+
+  <path d="M365 395h40m-12-12 12 12-12 12" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="426" y="258" width="326" height="274" rx="18" fill="#1e303a" stroke="#3b505b"/>
+  <circle cx="466" cy="302" r="20" fill="#d5aa5b"/>
+  <text x="460" y="309" fill="#101923" font-family="Arial, sans-serif" font-size="18" font-weight="700">2</text>
+  <text x="458" y="358" fill="#f3f1e9" font-family="Arial, sans-serif" font-size="24" font-weight="700">Express API</text>
+  <text x="458" y="402" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Protected route checks</text>
+  <text x="458" y="434" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Profile and library actions</text>
+  <text x="458" y="466" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Parameterized SQL queries</text>
+
+  <path d="M771 395h40m-12-12 12 12-12 12" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="832" y="258" width="292" height="274" rx="18" fill="#1e303a" stroke="#3b505b"/>
+  <circle cx="872" cy="302" r="20" fill="#d5aa5b"/>
+  <text x="866" y="309" fill="#101923" font-family="Arial, sans-serif" font-size="18" font-weight="700">3</text>
+  <text x="864" y="358" fill="#f3f1e9" font-family="Arial, sans-serif" font-size="24" font-weight="700">Borrow safely</text>
+  <text x="864" y="402" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">MySQL transaction</text>
+  <text x="864" y="434" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Row-locked availability</text>
+  <text x="864" y="466" fill="#c0cbd0" font-family="Arial, sans-serif" font-size="17">Redis session records</text>
+
+  <rect x="76" y="588" width="1048" height="2" fill="#354852"/>
+  <text x="76" y="642" fill="#aab8c0" font-family="Arial, sans-serif" font-size="18">AUTHENTICATION</text>
+  <text x="425" y="642" fill="#aab8c0" font-family="Arial, sans-serif" font-size="18">APPLICATION LOGIC</text>
+  <text x="832" y="642" fill="#aab8c0" font-family="Arial, sans-serif" font-size="18">CONSISTENT DATA</text>
+</svg>

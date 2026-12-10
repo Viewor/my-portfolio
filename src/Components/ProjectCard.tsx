@@ -73,30 +73,34 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
           )}
         </div>
 
-        <div className="flex gap-3 mt-auto pt-4 border-t border-border">
-          <a
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm text-highlight hover:text-warm font-semibold transition-colors group"
-            aria-label={`View ${title} project`}
-          >
-            <FaExternalLinkAlt className="group-hover:translate-x-1 transition-transform" />
-            Live Demo
-          </a>
-          {github && (
-            <a
-              href={github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 text-sm text-accent hover:text-primary font-semibold transition-colors"
-              aria-label={`View ${title} on GitHub`}
-            >
-              <FaGithub />
-              Source
-            </a>
-          )}
-        </div>
+        {(link || github) && (
+          <div className="flex gap-3 mt-auto pt-4 border-t border-border">
+            {link && (
+              <a
+                href={link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-sm text-highlight hover:text-warm font-semibold transition-colors group"
+                aria-label={`View ${title} project`}
+              >
+                <FaExternalLinkAlt className="group-hover:translate-x-1 transition-transform" />
+                Live Demo
+              </a>
+            )}
+            {github && (
+              <a
+                href={github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-sm text-accent hover:text-primary font-semibold transition-colors"
+                aria-label={`View ${title} on GitHub`}
+              >
+                <FaGithub />
+                Source
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </motion.article>
   );
