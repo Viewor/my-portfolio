@@ -6,7 +6,6 @@ interface Project {
   title: string;
   description: string;
   link: string;
-  github: string;
   image: string;
   tags: string[];
   category: string;
@@ -145,16 +144,6 @@ const ProjectModal: FC<ProjectModalProps> = ({ project, onClose }) => {
               className="text-accent hover:underline font-medium"
             >
               Live Demo ↗
-            </a>
-          )}
-          {project.github && (
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noreferrer"
-              className="text-accent hover:underline font-medium"
-            >
-              GitHub ↗
             </a>
           )}
         </div>

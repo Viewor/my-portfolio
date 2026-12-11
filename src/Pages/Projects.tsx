@@ -8,7 +8,7 @@ interface Project {
   title: string;
   description: string;
   link: string;
-  github: string;
+  github?: string;
   image: string;
   tags: string[];
   category: string;

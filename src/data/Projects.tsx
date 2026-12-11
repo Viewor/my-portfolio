@@ -14,7 +14,6 @@ const projects = [
 
 This project highlights my skills in building scalable, user-centric web applications with a clean and responsive design.`,
     link: "https://coastal-beach-resort.vercel.app/",
-    github: "https://github.com/erisndev/Coastal-Beach-Resort",
     image: coastal,
     tags: ["MongoDB", "ExpressJS", "ReactJS", "NodeJS", "TailwindCSS", "Shadcn-UI"],
     category: "Web",
@@ -33,7 +32,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "This responsive blog application was developed for a coastal beach resort, focusing purely on front-end technologies. It utilizes JavaScript objects and arrays to manage blog content dynamically without a backend. Featuring a clean layout, responsive design, and an interactive image section, the blog provides an engaging user experience across devices.",
     link: "https://github.com/Viewor/coastal_beach_resort_blog",
-    github: "https://github.com/Viewor/coastal_beach_resort_blog",
     image: blog,
     tags: ["ReactJS", "NodeJS", "TailwindCSS", "Shadcn-UI"],
     category: "Web",
@@ -52,7 +50,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A business finance workspace that brings financial tracking and operations into one place. The project includes a polished landing page and dashboard views designed for desktop and mobile screens.",
     link: "",
-    github: "",
     image: "/projects/finova360-cover.png",
     tags: ["Financial Dashboard", "Accounting", "Business Operations"],
     category: "Web",
@@ -71,7 +68,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A rental property platform that helps people discover rooms and rental homes. The responsive experience highlights room discovery, rental categories, and clear paths for prospective tenants.",
     link: "",
-    github: "",
     image: "/projects/sarenthub-cover.png",
     tags: ["Property Rental", "Room Listings", "Responsive Design"],
     category: "Web",
@@ -90,7 +86,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A wholesale spice and natural-products website showcasing featured goods, export-ready supply, and a quotation request journey for local and international buyers.",
     link: "",
-    github: "",
     image: "/projects/bella-spices-cover.png",
     tags: ["Product Catalogue", "Wholesale", "Quote Requests"],
     category: "Web",
@@ -109,7 +104,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A South African gaming platform celebrating local heritage through games and stories. The project features a bold, retro-inspired landing page and dedicated player and developer entry points.",
     link: "",
-    github: "",
     image: "/projects/rootarc-cover.png",
     tags: ["Gaming Platform", "South African Heritage", "Player Experience"],
     category: "Web",
@@ -128,7 +122,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A scalable online store built with WordPress, PHP, and JavaScript. Features include product filtering, cart management, and secure checkout.",
     link: "#",
-    github: "https://github.com/vuyo/ecommerce",
     image: ecommerceImg,
     tags: ["WordPress", "PHP", "JavaScript", "WooCommerce"],
     category: "Open Source",
@@ -147,7 +140,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "A centralized database for secondary schools, built with Laravel and MySQL. Includes student records, attendance tracking, and admin dashboards.",
     link: "#",
-    github: "https://github.com/vuyo/edu-db",
     image: eduDbImg,
     tags: ["Laravel", "MySQL", "Admin Panel", "Responsive UI"],
     category: "Mobile",
@@ -166,7 +158,6 @@ This project highlights my skills in building scalable, user-centric web applica
     description:
       "Platform to manage intern stipends securely. A web-based application used by NGOs to register interns, track attendance, and process stipends.",
     link: "https://stipend-platform.com",
-    github: "https://github.com/viewor/projects",
     image: eduDbImg,
     tags: ["ReactJS", "Node.js", "PostgreSQL", "TailwindCSS"],
     category: "Web",
